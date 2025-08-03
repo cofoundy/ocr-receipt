@@ -1,0 +1,19 @@
+{
+  "name": "aws-textract-receipt-poc",
+  "version": "1.0.0",
+  "description": "POC for receipt OCR using AWS Textract",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["ocr", "receipt", "aws", "textract"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-textract": "^3.507.0",
+    "@aws-sdk/client-s3": "^3.507.0",
+    "dotenv": "^16.4.1"
+  }
+}
